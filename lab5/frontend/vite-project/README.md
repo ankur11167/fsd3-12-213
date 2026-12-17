@@ -38,3 +38,8 @@ eg  <App/>   <Book/>   <user/> <Product/>    <ProductList/>
         It return two things 
         1. a variable
         2. a function
+
+    # useEffect
+    
+       
+    It is func. in react package that will automatically execute some func after page laod.
