@@ -32,3 +32,9 @@ eg.  App, Book , User , Product
 4. Component can called as html tags
 eg  <App/>   <Book/>   <user/> <Product/>    <ProductList/>
 5. must be closed   during rendering
+
+     # uSE State
+        it is func of react package that manage page state . State means update of page (html) of anything like button click, validation error, variable value change etc.
+        It return two things 
+        1. a variable
+        2. a function
