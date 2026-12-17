@@ -1,8 +1,8 @@
-import { useState, useEffect } from "react";
+
 import Product from "./product";
 
-const ProductList = () => {
-  const [products, setProducts] = useState([]);
+const ProductList19 = () => {
+ 
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -32,4 +32,4 @@ const ProductList = () => {
     </section>
   );
 };
-export default ProductList;
+export default ProductList19;
